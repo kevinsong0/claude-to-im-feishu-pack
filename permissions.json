@@ -1,0 +1,12 @@
+{
+  "permissions": [
+    "contact:user.base:readonly",
+    "contact:user.employee_id:readonly",
+    "im:message",
+    "im:message:send_as_bot",
+    "im:chat",
+    "im:chat:readonly",
+    "im:chat.member:readonly",
+    "im:resource"
+  ]
+}
